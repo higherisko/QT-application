@@ -21,6 +21,7 @@
 #include "widgets/settings.hpp"
 #include "widgets/PLcNetworkingSettings.hpp"
 #include "widgets/PlcSettings.hpp"
+#include "widgets/PlcStatus.hpp"
 
 class MainWindow : public QMainWindow
 {
@@ -51,8 +52,8 @@ private:
     QAction *settingsPlcAction;
 
     Credits *credits;
-
     Settings *settings;
+    plcStatus *Siemens_Plc_Status;
 
     void setupWidgets();
     void setupMenus();

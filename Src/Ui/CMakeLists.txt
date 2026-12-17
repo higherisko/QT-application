@@ -16,6 +16,9 @@ add_library(MainWindow
 
         widgets/PlcSettings.hpp
         widgets/PlcSettings.cpp
+
+        widgets/PlcStatus.hpp
+        widgets/PlcStatus.cpp
 )
 
 target_include_directories(MainWindow

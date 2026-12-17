@@ -19,6 +19,9 @@ void MainWindow::setupWidgets()
 
     settings = new Settings;
 
+    Siemens_Plc_Status = new plcStatus;
+    mainLayout->addWidget(Siemens_Plc_Status);
+
     // ipPortSelector = new NetworkSetting(settings);
     // settings->addWidget(ipPortSelector);
 

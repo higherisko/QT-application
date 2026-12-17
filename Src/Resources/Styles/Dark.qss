@@ -101,3 +101,13 @@ QGroupBox#PortBox QLineEdit
     border: 2px solid #2A374A;
     border-radius: 3px;
 }
+
+QWidget#PlcStatusWindow
+{
+    background-color: #182438;
+    color: #E8EEF8;
+    max-width: 200px;
+    max-height: 100px;
+    subcontrol-origin: margin;
+    subcontrol-position: top mid;
+}

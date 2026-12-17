@@ -5,6 +5,7 @@ addPlc::addPlc(QWidget *parent)
     mainLayout = new QVBoxLayout;
     this->setLayout(mainLayout);
     this->setStyleSheet(ActualStyle);
+    
 
     PlcSelectSet();
     PlcAddSet();

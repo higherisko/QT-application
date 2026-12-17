@@ -12,16 +12,6 @@
             "Ip": "192.168.1.10",
             "Port": "2000",
             "Protocol": "McProtocol"
-        },
-        "": {
-            "Ip": "0.0.0.0",
-            "Port": "0",
-            "Protocol": "Modbus",
-            "Transfer": "TCP"
-        },
-        "Plc": {
-            "Ip": "0.0.0.0",
-            "Port": "0"
         }
     }
 }
