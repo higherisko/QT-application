@@ -106,6 +106,12 @@ void Aplication::AppConfig()
     name = Config["api"]["Name"];
     w.setWindowTitle(name.c_str());
     PlcConfig(Config);
+    QList<QString> AllPlcs;
+    for(auto &v:Plcs.GetPlcsNames())
+    {
+        AllPlcs.append(v.c_str());
+    }
+    Plc_Status_Box_Create(AllPlcs);
 }
 
 void Aplication::PlcConfig(const nlohmann::json Plc)
@@ -174,3 +180,7 @@ void Aplication::TransferChangeDetect(const QString Transfer)
     Write << Config.dump(4);
 }
 
+void Aplication::Plc_Status_Box_Create(const QList<QString> Name)
+{
+    w.Create_Plcs_Status_Boxes(Name);
+}

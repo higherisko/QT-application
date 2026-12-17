@@ -19,9 +19,6 @@ void MainWindow::setupWidgets()
 
     settings = new Settings;
 
-    Siemens_Plc_Status = new plcStatus;
-    mainLayout->addWidget(Siemens_Plc_Status);
-
     // ipPortSelector = new NetworkSetting(settings);
     // settings->addWidget(ipPortSelector);
 
@@ -75,4 +72,22 @@ void MainWindow::Debug(QString debug)
 {
     QLabel *Label = new QLabel(debug);
     mainLayout->addWidget(Label);
+}
+
+void MainWindow::Create_Plcs_Status_Boxes(QList<QString> Plcs_Names)
+{
+   
+    for (QString &Name: Plcs_Names)
+    {
+        QHash<QString, plcStatus*>::Iterator It = Plc_Status_Boxes.find(Name);
+        if(It != Plc_Status_Boxes.end())
+        {
+            continue;
+        }
+        plcStatus *New_Plc = new plcStatus(this,Name);
+        Plc_Status_Boxes.insert_or_assign(Name,New_Plc);
+        mainLayout->addWidget(New_Plc);
+        
+    }
+
 }

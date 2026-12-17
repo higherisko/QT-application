@@ -16,6 +16,7 @@
 #include <QLabel>
 #include <QPushButton>
 #include <QGroupBox>
+#include <QHash>
 
 #include "widgets/credits.hpp"
 #include "widgets/settings.hpp"
@@ -53,7 +54,7 @@ private:
 
     Credits *credits;
     Settings *settings;
-    plcStatus *Siemens_Plc_Status;
+    QHash<QString,plcStatus*> Plc_Status_Boxes;
 
     void setupWidgets();
     void setupMenus();
@@ -61,4 +62,5 @@ private:
 public slots:
     void IpChangeSlot(QString Value);
     void PortChangeSlot(QString Value);
+    void Create_Plcs_Status_Boxes(QList<QString> Plcs_Names);
 };

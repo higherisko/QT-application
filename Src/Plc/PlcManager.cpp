@@ -114,3 +114,15 @@ uint16_t PlcManager::TransferSetting(const std::string Transfer, const std::stri
     Plcs.at(Name).SetTransfer(Transfer);
     return 1;
 }
+
+std::vector<std::string> PlcManager::GetPlcsNames()
+{
+    std::vector<std::string> Names;
+    std::unordered_map<std::string,Plc>::iterator It = Plcs.begin();
+    while(It != Plcs.end())
+    {
+        Names.push_back(It->first);
+        It++;
+    }
+    return Names;
+}

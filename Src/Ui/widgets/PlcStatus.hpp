@@ -14,11 +14,13 @@ class plcStatus:public QWidget
         qint16 ID;
         bool Conestion_Status;
     public:
-        plcStatus(QWidget *parent = nullptr);
+        plcStatus(QWidget *parent = nullptr,QString Name = "");
         QHBoxLayout *mainLayout;
         QLabel *Name_Of_Plc;
         QLabel *Connection_Status_Label;
 
         void Widgets_Setting();
+        void Set_Name(const QString Name) {this->Name = Name;}
+        QString Get_Name(){return this->Name;}
 
 };

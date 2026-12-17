@@ -30,6 +30,7 @@ public:
     void PlcSelectSet();
     QString GetCurrentPlc(){return CurrentPlc;}
 
+    QHash<QString,QPushButton*> Get_Plcs_Button_Map(){return PlcsButtonMap;}
 private:
     QHBoxLayout *mainLayout;
     

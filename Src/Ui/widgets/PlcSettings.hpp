@@ -21,6 +21,7 @@ public:
     QString GetCurrentPlc() { return CurrentPlc; }
     void PlcSelectSet();
     void PlcAddSet();
+    QList<QString> Get_Plcs_Buttons_Map_Name() {return PlcsButtonMap.keys();}
 signals:
     void AddPlcSignal(QString Name); // This func is used for qt adapter for sending name for new plc
     void PlcNameToIpSelectMenu(QString Name);

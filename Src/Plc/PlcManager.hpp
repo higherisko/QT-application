@@ -23,4 +23,5 @@ class PlcManager
         std::string GetPort(const std::string &Name){return Plcs.at(Name).GetPort();}
         std::string GetProtocol(const std::string &Name){return Plcs.at(Name).GetProtocol();}
         std::string GetTransfer(const std::string &Name){return Plcs.at(Name).GetTransfer();}
+        std::vector<std::string> GetPlcsNames();
 };

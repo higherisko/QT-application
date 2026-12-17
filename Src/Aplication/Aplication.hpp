@@ -50,4 +50,6 @@ public slots:
 
     void ProtocolChangeDetect(const QString Protocol);
     void TransferChangeDetect(const QString Transfer);
+
+    void Plc_Status_Box_Create(const QList<QString> Name);
 };

@@ -37,6 +37,7 @@ public:
     std::string GetPort(){return Comn.Port;}
     std::string GetTransfer(){return Comn.TransportLayer;}
     std::string GetProtocol(){return Comn.Protocol;}
+    std::string Get_Name(){return Name;}
     uint16_t SetIP(const std::string IP){Comn.IpAdress = IP;return 1;}
     uint16_t SetPort(const std::string Port){Comn.Port = Port;return 1;}
     uint16_t SetProtocol(const std::string Protocol){Comn.Protocol = Protocol;return 1;}
